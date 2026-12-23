@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean document silhouette with folded corner -->
+    <path
+        android:fillColor="#7FB2FF"
+        android:pathData="M34,26 C34,23.8 35.8,22 38,22 L59,22 L74,37 L74,82 C74,84.2 72.2,86 70,86 L38,86 C35.8,86 34,84.2 34,82 Z" />
+    <path
+        android:fillColor="#1E3A5F"
+        android:pathData="M59,22 L74,37 L63,37 C60.8,37 59,35.2 59,33 Z" />
+    <!-- Text line accents -->
+    <path
+        android:fillColor="#111315"
+        android:pathData="M43,49 h22 v4 h-22 z" />
+    <path
+        android:fillColor="#111315"
+        android:pathData="M43,59 h22 v4 h-22 z" />
+    <path
+        android:fillColor="#111315"
+        android:pathData="M43,69 h14 v4 h-14 z" />
+</vector>
